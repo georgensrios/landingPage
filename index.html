@@ -122,12 +122,8 @@
         <div class="row g-0 min-vh-hero align-items-stretch">
 
           <!-- Strip visual (esquerda no desktop, abaixo no mobile) -->
-          <div class="col-12 col-lg-5 order-2 order-lg-1">
+          <div class="hero-container col-12 col-lg-5 order-2 order-lg-1">
             <div class="hero-strip" aria-hidden="true">
-
-              <!-- Detalhe decorativo de fundo -->
-              <div class="strip-deco strip-deco--1"></div>
-              <div class="strip-deco strip-deco--2"></div>
 
               <!-- Imagem principal -->
               <figure class="hero-figure">
@@ -189,18 +185,6 @@
     </section>
     <!-- /HERO -->
 
-
-    <!-- ==========================================
-         STATS BANNER
-         UX: números de credibilidade entre seções —
-         "glance strip" que reforça autoridade
-         sem interromper o fluxo narrativo.
-    =========================================== -->
-    <section class="stats-banner" aria-label="Números em destaque">
-      <div class="container">
-
-      </div>
-    </section>
     <!-- /STATS -->
 
 
@@ -252,99 +236,94 @@
                       <!-- Carrossel Owl Carousel -->
                       <div class="owl-carousel servicos-carousel">
 
+                        <!-- Item 1 -->
                         <div class="item">
-                          <ul class="feature-list" style="text-align:justify" role="list">
-                            <li class="feature-item">
+                          <div class="feature-card">
+                            <div class="feature-header">
                               <div class="feature-icon" aria-hidden="true">
                                 <i class="bi bi-clipboard-heart-fill"></i>
                               </div>
-                              <div>
-                                <h3 class="feature-title">Avaliação Psicológica</h3>
-                                <p class="feature-desc">
-                                  Processo técnico e científico que utiliza testes e entrevistas para compreender o
-                                  funcionamento emocional, cognitivo e comportamental do indivíduo. É fundamental para
-                                  diagnósticos precisos, orientação profissional ou mapeamento de perfil, oferecendo
-                                  um norte claro para o tratamento ou tomadas de decisão importantes.
-                                </p>
-                              </div>
-                            </li>
-                          </ul>
+                              <h3 class="feature-title">Avaliação Psicológica</h3>
+                            </div>
+                            <p class="feature-desc">
+                              Processo técnico e científico que utiliza testes e entrevistas para compreender o
+                              funcionamento emocional, cognitivo e comportamental do indivíduo. É fundamental para
+                              diagnósticos precisos, orientação profissional ou mapeamento de perfil, oferecendo
+                              um norte claro para o tratamento ou tomadas de decisão importantes.
+                            </p>
+                          </div>
                         </div>
 
+                        <!-- Item 2 -->
                         <div class="item">
-                          <ul class="feature-list" style="text-align:justify" role="list">
-                            <li class="feature-item">
+                          <div class="feature-card">
+                            <div class="feature-header">
                               <div class="feature-icon" aria-hidden="true">
                                 <i class="bi bi-lightbulb-fill"></i>
                               </div>
-                              <div>
-                                <h3 class="feature-title">Terapia Cognitivo-Comportamental (TCC)</h3>
-                                <p class="feature-desc">
-                                  Uma abordagem focada na resolução de problemas atuais e na modificação de padrões de
-                                  pensamento e comportamento disfuncionais. É altamente eficaz para tratar ansiedade,
-                                  depressão e fobias, ajudando o paciente a desenvolver habilidades práticas para
-                                  lidar com os desafios do dia a dia.
-                                </p>
-                              </div>
-                            </li>
-                          </ul>
+                              <h3 class="feature-title">Terapia Cognitivo-Comportamental (TCC)</h3>
+                            </div>
+                            <p class="feature-desc">
+                              Uma abordagem focada na resolução de problemas atuais e na modificação de padrões de
+                              pensamento e comportamento disfuncionais. É altamente eficaz para tratar ansiedade,
+                              depressão e fobias, ajudando o paciente a desenvolver habilidades práticas para
+                              lidar com os desafios do dia a dia.
+                            </p>
+                          </div>
                         </div>
 
+                        <!-- Item 3 -->
                         <div class="item">
-                          <ul class="feature-list" style="text-align:justify" role="list">
-                            <li class="feature-item">
+                          <div class="feature-card">
+                            <div class="feature-header">
                               <div class="feature-icon" aria-hidden="true">
                                 <i class="bi bi-person-heart"></i>
                               </div>
-                              <div>
-                                <h3 class="feature-title">Abordagem Centrada na Pessoa (ACP)</h3>
-                                <p class="feature-desc">
-                                  Pautada na empatia, aceitação incondicional e autenticidade, esta abordagem acredita
-                                  no potencial de crescimento inerente a cada ser humano. O foco está em criar um
-                                  ambiente seguro e acolhedor para que o paciente se sinta livre para explorar seus
-                                  sentimentos e se tornar protagonista da sua própria mudança.
-                                </p>
-                              </div>
-                            </li>
-                          </ul>
+                              <h3 class="feature-title">Abordagem Centrada na Pessoa (ACP)</h3>
+                            </div>
+                            <p class="feature-desc">
+                              Pautada na empatia, aceitação incondicional e autenticidade, esta abordagem acredita
+                              no potencial de crescimento inerente a cada ser humano. O foco está em criar um
+                              ambiente seguro e acolhedor para que o paciente se sinta livre para explorar seus
+                              sentimentos e se tornar protagonista da sua própria mudança.
+                            </p>
+                          </div>
                         </div>
 
+                        <!-- Item 4 -->
                         <div class="item">
-                          <ul class="feature-list" style="text-align:justify" role="list">
-                            <li class="feature-item">
+                          <div class="feature-card">
+                            <div class="feature-header">
                               <div class="feature-icon" aria-hidden="true">
                                 <i class="bi bi-people-fill"></i>
                               </div>
-                              <div>
-                                <h3 class="feature-title">Terapia Sistêmica</h3>
-                                <p class="feature-desc">
-                                  Diferente das terapias individuais tradicionais, o olhar sistêmico compreende o
-                                  indivíduo através das suas relações (família, trabalho, amizades). É ideal para
-                                  mediar conflitos familiares ou de casal, entendendo como a dinâmica do grupo
-                                  influencia o bem-estar de cada membro.
-                                </p>
-                              </div>
-                            </li>
-                          </ul>
+                              <h3 class="feature-title">Terapia Sistêmica</h3>
+                            </div>
+                            <p class="feature-desc">
+                              Diferente das terapias individuais tradicionais, o olhar sistêmico compreende o
+                              indivíduo através das suas relações (família, trabalho, amizades). É ideal para
+                              mediar conflitos familiares ou de casal, entendendo como a dinâmica do grupo
+                              influencia o bem-estar de cada membro.
+                            </p>
+                          </div>
                         </div>
 
+                        <!-- Item 5 -->
                         <div class="item">
-                          <ul class="feature-list" style="text-align:justify" role="list">
-                            <li class="feature-item">
+                          <div class="feature-card">
+                            <div class="feature-header">
                               <div class="feature-icon" aria-hidden="true">
                                 <i class="bi bi-search-heart"></i>
                               </div>
-                              <div>
-                                <h3 class="feature-title">Análise do Comportamento</h3>
-                                <p class="feature-desc">
-                                  Foca na compreensão de como o ambiente influencia nossas ações. Através da
-                                  identificação de comportamentos que geram sofrimento, trabalhamos na construção de
-                                  novos hábitos e na modificação de reações automáticas, promovendo uma vida mais
-                                  funcional e equilibrada.
-                                </p>
-                              </div>
-                            </li>
-                          </ul>
+                              <h3 class="feature-title">Análise do Comportamento</h3>
+                            </div>
+                            <p class="feature-desc">
+                              Foca na compreensão de como o ambiente influencia nossas ações. Através da
+                              identificação de comportamentos que geram sofrimento, trabalhamos na construção de
+                              novos hábitos e na modificação de reações automáticas, promovendo uma vida mais
+                              funcional e equilibrada.
+                            </p>
+                          </div>
                         </div>
 
                       </div>

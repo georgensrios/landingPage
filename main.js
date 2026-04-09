@@ -125,19 +125,27 @@
       dots: true,
       autoplay: false,
       autoplayHoverPause: true,
+      center: true,
       navText: [
         '<i class="bi bi-chevron-left" aria-hidden="true"></i>',
         '<i class="bi bi-chevron-right" aria-hidden="true"></i>'
       ],
       responsive: {
         0: {
-          items: 1
+          items: 1,
+          stagePadding: 20
+        },
+        576: {
+          items: 1,
+          stagePadding: 40
         },
         768: {
-          items: 1
+          items: 1,
+          stagePadding: 60
         },
         992: {
-          items: 1
+          items: 1,
+          stagePadding: 80
         }
       }
     });
