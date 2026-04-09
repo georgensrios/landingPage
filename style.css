@@ -1159,3 +1159,79 @@ ul[role="list"] { list-style: none; }
         font-size: 1.5rem;
     }
 }
+
+
+/* ==============================================
+   OWL CAROUSEL – Estilos personalizados
+   para o carrossel de serviços
+============================================== */
+.servicos-carousel {
+  padding: 1rem 0 3rem;
+}
+
+.servicos-carousel .item {
+  padding: 0 0.5rem;
+}
+
+/* Navegação (setas) */
+.servicos-carousel .owl-nav {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.servicos-carousel .owl-nav button {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--clr-navy) !important;
+  color: #fff !important;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background var(--dur-base), transform var(--dur-base);
+}
+
+.servicos-carousel .owl-nav button:hover {
+  background: var(--clr-accent) !important;
+  transform: scale(1.1);
+}
+
+.servicos-carousel .owl-nav button i {
+  font-size: 1.2rem;
+}
+
+/* Dots (indicadores) */
+.servicos-carousel .owl-dots {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 1.5rem;
+}
+
+.servicos-carousel .owl-dots .owl-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--clr-border) !important;
+  border: none;
+  transition: background var(--dur-base), transform var(--dur-base);
+}
+
+.servicos-carousel .owl-dots .owl-dot:hover,
+.servicos-carousel .owl-dots .owl-dot.active {
+  background: var(--clr-accent) !important;
+  transform: scale(1.2);
+}
+
+/* Remover padding padrão do owl-theme */
+.servicos-carousel .owl-stage-outer {
+  padding: 0.5rem 0;
+}
+
+/* Animações suaves */
+.servicos-carousel .item {
+  animation: fadeIn 0.5s ease;
+}

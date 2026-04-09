@@ -4,7 +4,8 @@
    2. IntersectionObserver: revela elementos ao scroll
    3. Smooth scroll para âncoras internas
    4. Destaca o link ativo da navbar ao rolar
-============================================== */
+   5. Owl Carousel: inicialização do carrossel
+ ============================================== */
 
 (function () {
   'use strict';
@@ -110,5 +111,36 @@
 
   window.addEventListener('scroll', setActiveLink, { passive: true });
   setActiveLink();
+
+
+  /* ------------------------------------------
+     5. OWL CAROUSEL – inicialização do
+        carrossel de serviços
+  ------------------------------------------ */
+  $(document).ready(function(){
+    $('.servicos-carousel').owlCarousel({
+      loop: true,
+      margin: 30,
+      nav: true,
+      dots: true,
+      autoplay: false,
+      autoplayHoverPause: true,
+      navText: [
+        '<i class="bi bi-chevron-left" aria-hidden="true"></i>',
+        '<i class="bi bi-chevron-right" aria-hidden="true"></i>'
+      ],
+      responsive: {
+        0: {
+          items: 1
+        },
+        768: {
+          items: 1
+        },
+        992: {
+          items: 1
+        }
+      }
+    });
+  });
 
 })();

@@ -17,6 +17,8 @@
     href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap"
     rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
 
   <link rel="stylesheet" href="style.css" />
 </head>
@@ -97,6 +99,8 @@
             <input id="search-desktop" type="search" placeholder="Buscar algo…" aria-label="Buscar" />
           </div>
         </div>
+      </div>
+    </div>
   </nav>
 
 
@@ -245,306 +249,276 @@
                   <div class="row justify-content-center">
                     <div class="col-12">
 
-                      <!-- Carrossel Bootstrap -->
-                      <div id="servicosCarousel" class="carousel slide" data-bs-ride="false" data-bs-touch="true">
+                      <!-- Carrossel Owl Carousel -->
+                      <div class="owl-carousel servicos-carousel">
 
-                        <!-- Dots -->
-                        <div class="carousel-indicators servicos-indicators">
-                          <button type="button" data-bs-target="#servicosCarousel" data-bs-slide-to="0" class="active"
-                            aria-current="true" aria-label="Slide 1"></button>
-                          <button type="button" data-bs-target="#servicosCarousel" data-bs-slide-to="1"
-                            aria-label="Slide 2"></button>
-                          <button type="button" data-bs-target="#servicosCarousel" data-bs-slide-to="2"
-                            aria-label="Slide 3"></button>
-                          <button type="button" data-bs-target="#servicosCarousel" data-bs-slide-to="3"
-                            aria-label="Slide 4"></button>
-                          <button type="button" data-bs-target="#servicosCarousel" data-bs-slide-to="4"
-                            aria-label="Slide 5"></button>
+                        <div class="item">
+                          <ul class="feature-list" style="text-align:justify" role="list">
+                            <li class="feature-item">
+                              <div class="feature-icon" aria-hidden="true">
+                                <i class="bi bi-clipboard-heart-fill"></i>
+                              </div>
+                              <div>
+                                <h3 class="feature-title">Avaliação Psicológica</h3>
+                                <p class="feature-desc">
+                                  Processo técnico e científico que utiliza testes e entrevistas para compreender o
+                                  funcionamento emocional, cognitivo e comportamental do indivíduo. É fundamental para
+                                  diagnósticos precisos, orientação profissional ou mapeamento de perfil, oferecendo
+                                  um norte claro para o tratamento ou tomadas de decisão importantes.
+                                </p>
+                              </div>
+                            </li>
+                          </ul>
                         </div>
 
-                        <!-- Slides — cada li vira um carousel-item -->
-                        <div class="carousel-inner servicos-inner">
-
-                          <div class="carousel-item active">
-                            <ul class="feature-list" style="text-align:justify" role="list">
-                              <li class="feature-item">
-                                <div class="feature-icon" aria-hidden="true">
-                                  <i class="bi bi-clipboard-heart-fill"></i>
-                                </div>
-                                <div>
-                                  <h3 class="feature-title">Avaliação Psicológica</h3>
-                                  <p class="feature-desc">
-                                    Processo técnico e científico que utiliza testes e entrevistas para compreender o
-                                    funcionamento emocional, cognitivo e comportamental do indivíduo. É fundamental para
-                                    diagnósticos precisos, orientação profissional ou mapeamento de perfil, oferecendo
-                                    um norte claro para o tratamento ou tomadas de decisão importantes.
-                                  </p>
-                                </div>
-                              </li>
-                            </ul>
-                          </div>
-
-                          <div class="carousel-item">
-                            <ul class="feature-list" style="text-align:justify" role="list">
-                              <li class="feature-item">
-                                <div class="feature-icon" aria-hidden="true">
-                                  <i class="bi bi-lightbulb-fill"></i>
-                                </div>
-                                <div>
-                                  <h3 class="feature-title">Terapia Cognitivo-Comportamental (TCC)</h3>
-                                  <p class="feature-desc">
-                                    Uma abordagem focada na resolução de problemas atuais e na modificação de padrões de
-                                    pensamento e comportamento disfuncionais. É altamente eficaz para tratar ansiedade,
-                                    depressão e fobias, ajudando o paciente a desenvolver habilidades práticas para
-                                    lidar com os desafios do dia a dia.
-                                  </p>
-                                </div>
-                              </li>
-                            </ul>
-                          </div>
-
-                          <div class="carousel-item">
-                            <ul class="feature-list" style="text-align:justify" role="list">
-                              <li class="feature-item">
-                                <div class="feature-icon" aria-hidden="true">
-                                  <i class="bi bi-person-heart"></i>
-                                </div>
-                                <div>
-                                  <h3 class="feature-title">Abordagem Centrada na Pessoa (ACP)</h3>
-                                  <p class="feature-desc">
-                                    Pautada na empatia, aceitação incondicional e autenticidade, esta abordagem acredita
-                                    no potencial de crescimento inerente a cada ser humano. O foco está em criar um
-                                    ambiente seguro e acolhedor para que o paciente se sinta livre para explorar seus
-                                    sentimentos e se tornar protagonista da sua própria mudança.
-                                  </p>
-                                </div>
-                              </li>
-                            </ul>
-                          </div>
-
-                          <div class="carousel-item">
-                            <ul class="feature-list" style="text-align:justify" role="list">
-                              <li class="feature-item">
-                                <div class="feature-icon" aria-hidden="true">
-                                  <i class="bi bi-people-fill"></i>
-                                </div>
-                                <div>
-                                  <h3 class="feature-title">Terapia Sistêmica</h3>
-                                  <p class="feature-desc">
-                                    Diferente das terapias individuais tradicionais, o olhar sistêmico compreende o
-                                    indivíduo através das suas relações (família, trabalho, amizades). É ideal para
-                                    mediar conflitos familiares ou de casal, entendendo como a dinâmica do grupo
-                                    influencia o bem-estar de cada membro.
-                                  </p>
-                                </div>
-                              </li>
-                            </ul>
-                          </div>
-
-                          <div class="carousel-item">
-                            <ul class="feature-list" style="text-align:justify" role="list">
-                              <li class="feature-item">
-                                <div class="feature-icon" aria-hidden="true">
-                                  <i class="bi bi-search-heart"></i>
-                                </div>
-                                <div>
-                                  <h3 class="feature-title">Análise do Comportamento</h3>
-                                  <p class="feature-desc">
-                                    Foca na compreensão de como o ambiente influencia nossas ações. Através da
-                                    identificação de comportamentos que geram sofrimento, trabalhamos na construção de
-                                    novos hábitos e na modificação de reações automáticas, promovendo uma vida mais
-                                    funcional e equilibrada.
-                                  </p>
-                                </div>
-                              </li>
-                            </ul>
-                          </div>
-
+                        <div class="item">
+                          <ul class="feature-list" style="text-align:justify" role="list">
+                            <li class="feature-item">
+                              <div class="feature-icon" aria-hidden="true">
+                                <i class="bi bi-lightbulb-fill"></i>
+                              </div>
+                              <div>
+                                <h3 class="feature-title">Terapia Cognitivo-Comportamental (TCC)</h3>
+                                <p class="feature-desc">
+                                  Uma abordagem focada na resolução de problemas atuais e na modificação de padrões de
+                                  pensamento e comportamento disfuncionais. É altamente eficaz para tratar ansiedade,
+                                  depressão e fobias, ajudando o paciente a desenvolver habilidades práticas para
+                                  lidar com os desafios do dia a dia.
+                                </p>
+                              </div>
+                            </li>
+                          </ul>
                         </div>
-                        <!-- /carousel-inner -->
 
-                        <!-- Botão anterior -->
-                        <button class="carousel-control-prev servicos-nav-btn" type="button"
-                          data-bs-target="#servicosCarousel" data-bs-slide="prev" aria-label="Anterior">
-                          <i class="bi bi-chevron-left" aria-hidden="true"></i>
-                          <span class="visually-hidden">Anterior</span>
-                        </button>
+                        <div class="item">
+                          <ul class="feature-list" style="text-align:justify" role="list">
+                            <li class="feature-item">
+                              <div class="feature-icon" aria-hidden="true">
+                                <i class="bi bi-person-heart"></i>
+                              </div>
+                              <div>
+                                <h3 class="feature-title">Abordagem Centrada na Pessoa (ACP)</h3>
+                                <p class="feature-desc">
+                                  Pautada na empatia, aceitação incondicional e autenticidade, esta abordagem acredita
+                                  no potencial de crescimento inerente a cada ser humano. O foco está em criar um
+                                  ambiente seguro e acolhedor para que o paciente se sinta livre para explorar seus
+                                  sentimentos e se tornar protagonista da sua própria mudança.
+                                </p>
+                              </div>
+                            </li>
+                          </ul>
+                        </div>
 
-                        <!-- Botão próximo -->
-                        <button class="carousel-control-next servicos-nav-btn" type="button"
-                          data-bs-target="#servicosCarousel" data-bs-slide="next" aria-label="Próximo">
-                          <i class="bi bi-chevron-right" aria-hidden="true"></i>
-                          <span class="visually-hidden">Próximo</span>
-                        </button>
+                        <div class="item">
+                          <ul class="feature-list" style="text-align:justify" role="list">
+                            <li class="feature-item">
+                              <div class="feature-icon" aria-hidden="true">
+                                <i class="bi bi-people-fill"></i>
+                              </div>
+                              <div>
+                                <h3 class="feature-title">Terapia Sistêmica</h3>
+                                <p class="feature-desc">
+                                  Diferente das terapias individuais tradicionais, o olhar sistêmico compreende o
+                                  indivíduo através das suas relações (família, trabalho, amizades). É ideal para
+                                  mediar conflitos familiares ou de casal, entendendo como a dinâmica do grupo
+                                  influencia o bem-estar de cada membro.
+                                </p>
+                              </div>
+                            </li>
+                          </ul>
+                        </div>
+
+                        <div class="item">
+                          <ul class="feature-list" style="text-align:justify" role="list">
+                            <li class="feature-item">
+                              <div class="feature-icon" aria-hidden="true">
+                                <i class="bi bi-search-heart"></i>
+                              </div>
+                              <div>
+                                <h3 class="feature-title">Análise do Comportamento</h3>
+                                <p class="feature-desc">
+                                  Foca na compreensão de como o ambiente influencia nossas ações. Através da
+                                  identificação de comportamentos que geram sofrimento, trabalhamos na construção de
+                                  novos hábitos e na modificação de reações automáticas, promovendo uma vida mais
+                                  funcional e equilibrada.
+                                </p>
+                              </div>
+                            </li>
+                          </ul>
+                        </div>
 
                       </div>
-                      <!-- /carousel -->
-
-                      <!-- Contador -->
-                      <p class="servicos-counter text-center" id="servicosCounter">1 / 5</p>
+                      <!-- /owl-carousel -->
 
                     </div>
                   </div>
                 </div>
               </section>
-              <!-- /EXPERIENCE -->
+              <!-- /SERVIÇOS -->
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- /EXPERIENCE -->
 
 
-              <!-- ==========================================
+    <!-- ==========================================
          SERVICES SECTION
          UX: cards de serviço escaneáveis;
          hover revela CTA; grid 1→2→3 colunas.
     =========================================== -->
-              <section class="services-section" id="services" aria-labelledby="srv-title">
-                <div class="container">
+    <section class="services-section" id="services" aria-labelledby="srv-title">
+      <div class="container">
 
-                  <div class="section-header text-center">
-                    <p class="section-label">O que oferecemos</p>
-                    <h2 class="section-title" id="srv-title">
-                      Serviços feitos<br /><em>para você</em>
-                    </h2>
-                  </div>
+        <div class="section-header text-center">
+          <p class="section-label">O que oferecemos</p>
+          <h2 class="section-title" id="srv-title">
+            Serviços feitos<br /><em>para você</em>
+          </h2>
+        </div>
 
-                  <div class="services-grid">
+        <div class="services-grid">
 
-                    <article class="service-card" tabindex="0">
-                      <div class="service-icon" aria-hidden="true"><i class="bi bi-person-heart"></i></div>
-                      <h3 class="service-title">Terapia Individual</h3>
-                      <p class="service-desc">Sessões individuais focadas em autoconhecimento, ansiedade, depressão e
-                        crescimento pessoal.</p>
-                      <a href="#" class="service-link">Saiba mais <i class="bi bi-arrow-right"
-                          aria-hidden="true"></i></a>
-                    </article>
+          <article class="service-card" tabindex="0">
+            <div class="service-icon" aria-hidden="true"><i class="bi bi-person-heart"></i></div>
+            <h3 class="service-title">Terapia Individual</h3>
+            <p class="service-desc">Sessões individuais focadas em autoconhecimento, ansiedade, depressão e
+              crescimento pessoal.</p>
+            <a href="#" class="service-link">Saiba mais <i class="bi bi-arrow-right"
+                aria-hidden="true"></i></a>
+          </article>
 
-                    <article class="service-card" tabindex="0">
-                      <div class="service-icon" aria-hidden="true"><i class="bi bi-people"></i></div>
-                      <h3 class="service-title">Terapia de Casal</h3>
-                      <p class="service-desc">Mediação e comunicação saudável para casais em diferentes fases do
-                        relacionamento.</p>
-                      <a href="#" class="service-link">Saiba mais <i class="bi bi-arrow-right"
-                          aria-hidden="true"></i></a>
-                    </article>
+          <article class="service-card" tabindex="0">
+            <div class="service-icon" aria-hidden="true"><i class="bi bi-people"></i></div>
+            <h3 class="service-title">Terapia de Casal</h3>
+            <p class="service-desc">Mediação e comunicação saudável para casais em diferentes fases do
+              relacionamento.</p>
+            <a href="#" class="service-link">Saiba mais <i class="bi bi-arrow-right"
+                aria-hidden="true"></i></a>
+          </article>
 
-                    <article class="service-card" tabindex="0">
-                      <div class="service-icon" aria-hidden="true"><i class="bi bi-balloon-heart"></i></div>
-                      <h3 class="service-title">Psicologia Infantil</h3>
-                      <p class="service-desc">Suporte especializado para crianças e adolescentes em suas fases de
-                        desenvolvimento.</p>
-                      <a href="#" class="service-link">Saiba mais <i class="bi bi-arrow-right"
-                          aria-hidden="true"></i></a>
-                    </article>
+          <article class="service-card" tabindex="0">
+            <div class="service-icon" aria-hidden="true"><i class="bi bi-balloon-heart"></i></div>
+            <h3 class="service-title">Psicologia Infantil</h3>
+            <p class="service-desc">Suporte especializado para crianças e adolescentes em suas fases de
+              desenvolvimento.</p>
+            <a href="#" class="service-link">Saiba mais <i class="bi bi-arrow-right"
+                aria-hidden="true"></i></a>
+          </article>
 
-                  </div>
+        </div>
 
-                </div>
-              </section>
-              <!-- /SERVICES -->
+      </div>
+    </section>
+    <!-- /SERVICES -->
 
 
-              <!-- ==========================================
+    <!-- ==========================================
          TESTIMONIAL SECTION
          UX: prova social humanizada — citação
          com foto e nome gera credibilidade.
     =========================================== -->
-              <section class="testimonial-section" aria-labelledby="test-title">
-                <div class="container">
+    <section class="testimonial-section" aria-labelledby="test-title">
+      <div class="container">
 
-                  <p class="section-label text-center">Depoimentos</p>
-                  <h2 class="section-title text-center" id="test-title">
-                    O que nossos pacientes<br /><em>dizem sobre nós</em>
-                  </h2>
+        <p class="section-label text-center">Depoimentos</p>
+        <h2 class="section-title text-center" id="test-title">
+          O que nossos pacientes<br /><em>dizem sobre nós</em>
+        </h2>
 
-                  <div class="testimonials-grid">
+        <div class="testimonials-grid">
 
-                    <blockquote class="testimonial-card">
-                      <div class="testimonial-stars" aria-label="5 de 5 estrelas">
-                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
-                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
-                        <i class="bi bi-star-fill"></i>
-                      </div>
-                      <p class="testimonial-quote">
-                        "Encontrei aqui o suporte que precisava. A terapeuta é incrível
-                        e as sessões online tornaram tudo muito mais acessível."
-                      </p>
-                      <footer class="testimonial-author">
-                        <img src="https://placehold.co/48x48/b3d2df/2b4a5e?text=A" alt="Avatar de Ana"
-                          class="author-avatar" width="48" height="48" />
-                        <div>
-                          <p class="author-name">Ana Beatriz</p>
-                          <p class="author-role">Paciente há 8 meses</p>
-                        </div>
-                      </footer>
-                    </blockquote>
+          <blockquote class="testimonial-card">
+            <div class="testimonial-stars" aria-label="5 de 5 estrelas">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+            </div>
+            <p class="testimonial-quote">
+              "Encontrei aqui o suporte que precisava. A terapeuta é incrível
+              e as sessões online tornaram tudo muito mais acessível."
+            </p>
+            <footer class="testimonial-author">
+              <img src="https://placehold.co/48x48/b3d2df/2b4a5e?text=A" alt="Avatar de Ana"
+                class="author-avatar" width="48" height="48" />
+              <div>
+                <p class="author-name">Ana Beatriz</p>
+                <p class="author-role">Paciente há 8 meses</p>
+              </div>
+            </footer>
+          </blockquote>
 
-                    <blockquote class="testimonial-card testimonial-card--featured">
-                      <div class="testimonial-stars" aria-label="5 de 5 estrelas">
-                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
-                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
-                        <i class="bi bi-star-fill"></i>
-                      </div>
-                      <p class="testimonial-quote">
-                        "A terapia de casal transformou nossa comunicação. Recomendo
-                        para todos que buscam um relacionamento mais saudável."
-                      </p>
-                      <footer class="testimonial-author">
-                        <img src="https://placehold.co/48x48/5f8fa0/f0f7fc?text=C" alt="Avatar de Carlos"
-                          class="author-avatar" width="48" height="48" />
-                        <div>
-                          <p class="author-name">Carlos & Mariana</p>
-                          <p class="author-role">Pacientes há 1 ano</p>
-                        </div>
-                      </footer>
-                    </blockquote>
+          <blockquote class="testimonial-card testimonial-card--featured">
+            <div class="testimonial-stars" aria-label="5 de 5 estrelas">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+            </div>
+            <p class="testimonial-quote">
+              "A terapia de casal transformou nossa comunicação. Recomendo
+              para todos que buscam um relacionamento mais saudável."
+            </p>
+            <footer class="testimonial-author">
+              <img src="https://placehold.co/48x48/5f8fa0/f0f7fc?text=C" alt="Avatar de Carlos"
+                class="author-avatar" width="48" height="48" />
+              <div>
+                <p class="author-name">Carlos & Mariana</p>
+                <p class="author-role">Pacientes há 1 ano</p>
+              </div>
+            </footer>
+          </blockquote>
 
-                    <blockquote class="testimonial-card">
-                      <div class="testimonial-stars" aria-label="5 de 5 estrelas">
-                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
-                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
-                        <i class="bi bi-star-fill"></i>
-                      </div>
-                      <p class="testimonial-quote">
-                        "Meu filho evoluiu muito com o atendimento. A psicóloga é
-                        muito atenciosa e paciente com as crianças."
-                      </p>
-                      <footer class="testimonial-author">
-                        <img src="https://placehold.co/48x48/c9a98a/fff8f0?text=R" alt="Avatar de Regina"
-                          class="author-avatar" width="48" height="48" />
-                        <div>
-                          <p class="author-name">Regina Costa</p>
-                          <p class="author-role">Mãe de paciente</p>
-                        </div>
-                      </footer>
-                    </blockquote>
+          <blockquote class="testimonial-card">
+            <div class="testimonial-stars" aria-label="5 de 5 estrelas">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+            </div>
+            <p class="testimonial-quote">
+              "Meu filho evoluiu muito com o atendimento. A psicóloga é
+              muito atenciosa e paciente com as crianças."
+            </p>
+            <footer class="testimonial-author">
+              <img src="https://placehold.co/48x48/c9a98a/fff8f0?text=R" alt="Avatar de Regina"
+                class="author-avatar" width="48" height="48" />
+              <div>
+                <p class="author-name">Regina Costa</p>
+                <p class="author-role">Mãe de paciente</p>
+              </div>
+            </footer>
+          </blockquote>
 
-                  </div>
-                </div>
-              </section>
-              <!-- /TESTIMONIAL -->
+        </div>
+      </div>
+    </section>
+    <!-- /TESTIMONIAL -->
 
 
-              <!-- ==========================================
+    <!-- ==========================================
          CTA BANNER – Conversão final
          UX: seção de urgência suave; fundo escuro
          cria contraste e delimita a "zona de decisão".
     =========================================== -->
-              <section class="cta-banner" id="signup" aria-labelledby="cta-title">
-                <div class="container">
-                  <div class="cta-inner">
-                    <div class="cta-text">
-                      <p class="section-label cta-label">Dê o primeiro passo</p>
-                      <h2 class="cta-title" id="cta-title">
-                        Você merece se<br /><em>sentir melhor.</em>
-                      </h2>
-                      <p class="cta-sub">
-                        Agende sua primeira sessão hoje. Sem burocracia,
-                        sem julgamentos — apenas cuidado.
-                      </p>
-                    </div>
+    <section class="cta-banner" id="signup" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-inner">
+          <div class="cta-text">
+            <p class="section-label cta-label">Dê o primeiro passo</p>
+            <h2 class="cta-title" id="cta-title">
+              Você merece se<br /><em>sentir melhor.</em>
+            </h2>
+            <p class="cta-sub">
+              Agende sua primeira sessão hoje. Sem burocracia,
+              sem julgamentos — apenas cuidado.
+            </p>
+          </div>
 
-                  </div>
-                </div>
-              </section>
-              <!-- /CTA BANNER -->
+        </div>
+      </div>
+    </section>
+    <!-- /CTA BANNER -->
 
   </main>
 
@@ -622,8 +596,12 @@
   </a>
 
   <script src="script.js"></script>
+  <!-- jQuery (necessário para Owl Carousel) -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
   <!-- Bootstrap 5 JS -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Owl Carousel JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
   <script src="main.js"></script>
 </body>
 
