@@ -25,24 +25,11 @@
 
 <body>
 
-  <!-- =============================================
-       SKIP LINK – Acessibilidade: pula direto ao
-       conteúdo principal (leitores de tela / teclado)
-  ============================================== -->
   <a class="skip-link" href="#main-content">Pular para o conteúdo</a>
 
-
-  <!-- =============================================
-       NAVBAR
-       UX: sticky, transparente no topo e sólida
-       ao rolar; logo com nome; busca acessível;
-       botão CTA com alto contraste.
-       Mobile: hamburguer com overlay suave.
-  ============================================== -->
   <nav class="navbar navbar-expand-lg navbar-btpsycho" id="navbar" aria-label="Navegação principal">
     <div class="container navbar-inner">
 
-      <!-- Marca / Logo -->
       <a class="navbar-brand brand-link" href="#" aria-label="BT Psycho – página inicial">
         <div class="brand-icon" aria-hidden="true">
           <i class="fa-solid fa-brain"></i>
@@ -52,7 +39,6 @@
         </div>
       </a>
 
-      <!-- Hamburguer (mobile) -->
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
         aria-controls="mainNav" aria-expanded="false" aria-label="Abrir menu">
         <span class="toggler-bar"></span>
@@ -60,10 +46,8 @@
         <span class="toggler-bar"></span>
       </button>
 
-      <!-- Conteúdo colapsável -->
       <div class="collapse navbar-collapse" id="mainNav">
 
-        <!-- Busca — dentro do menu em mobile -->
         <div class="nav-search-wrapper d-lg-none my-4">
           <label for="search-mobile" class="visually-hidden">Buscar</label>
           <div class="search-field">
@@ -78,16 +62,19 @@
             <a class="nav-link active" href="#hero" aria-current="page">Home</a>
           </li>
           <li class="nav-item" role="listitem">
-            <a class="nav-link" href="#experience">Experiência</a>
+            <a class="nav-link" href="#servicos">Especialidade e Atuação</a>
+          </li>
+          <li class="nav-item" role="listitem">
+            <a class="nav-link" href="#hero-container">Sobre</a>
           </li>
           <li class="nav-item" role="listitem">
             <a class="nav-link" href="#services">Serviços</a>
           </li>
           <li class="nav-item" role="listitem">
-            <a class="nav-link" href="#psychologists">Psicólogos</a>
+            <a class="nav-link" href="#site-footer">Redes Sociais</a>
           </li>
           <li class="nav-item" role="listitem">
-            <a class="nav-link" href="#about">Sobre</a>
+            <a class="nav-link" href="#footer-contact-col">Contato</a>
           </li>
         </ul>
 
@@ -104,25 +91,14 @@
   </nav>
 
 
-  <!-- =============================================
-       MAIN – conteúdo principal
-  ============================================== -->
   <main id="main-content">
 
-    <!-- ==========================================
-         HERO SECTION
-         UX: headline clara e hierarquizada;
-         CTA primário em destaque; imagem reforça
-         contexto emocional; tagline gera confiança.
-         Mobile: texto centralizado, imagem compacta.
-         Desktop: split layout assimétrico.
-    =========================================== -->
     <section class="hero-section" id="hero" aria-label="Introdução">
       <div class="container-fluid px-0">
         <div class="row g-0 min-vh-hero align-items-stretch">
 
           <!-- Strip visual (esquerda no desktop, abaixo no mobile) -->
-          <div class="hero-container col-12 col-lg-5 order-2 order-lg-1">
+          <div class="hero-container col-12 col-lg-5 order-2 order-lg-1" id="hero-container">
             <div class="hero-strip" aria-hidden="true">
 
               <!-- Imagem principal -->
@@ -135,7 +111,6 @@
                 </div>
               </figure>
 
-              <!-- CTA principal -->
               <div class="sobre w-75 p-3 rounded-5 shadow-lg:0 1rem 3rem rgba($black, .175)" href="#signup">
                 <p>Bacharel em psicologia pela Universidade Nobre de Feira de Santana (UNIFAN), Dr.h.c pela Faculdade
                   Formação Brasileira e Internacional de Capelania e a Ordem dos Capelães do Brasil (OCB).</p>
@@ -148,14 +123,12 @@
           <div class="col-12 col-lg-7 order-1 order-lg-2 d-flex align-items-center">
             <div class="hero-content">
 
-              <!-- Headline principal — ponto mais importante da página -->
               <h1 class="hero-headline">
                 Cuidar da sua<br />
                 <em>mente</em> é o maior<br />
                 ato de coragem.
               </h1>
 
-              <!-- Subtítulo / proposta de valor -->
               <p class="hero-subhead">
                 A ciência psicológica pode ser uma luz na escuridão.
                 Estou aqui para oferecer a melhor perspectiva —
@@ -183,18 +156,7 @@
         </div>
       </div>
     </section>
-    <!-- /HERO -->
 
-    <!-- /STATS -->
-
-
-    <!-- ==========================================
-         EXPERIENCE SECTION
-         UX: narrativa em 3 pilares com ícones;
-         imagem emocional à esquerda ancora o
-         bloco de texto; copy empático e direto.
-         Mobile: empilhado; Desktop: split 5|7.
-    =========================================== -->
     <section class="experience-section" id="experience" aria-labelledby="exp-title">
       <div class="container-fluid px-0">
         <div class="row g-0 align-items-stretch">
@@ -202,27 +164,20 @@
           <!-- Imagem emocional -->
           <div class="col-12 col-lg-5 exp-media-col">
             <div class="exp-media-wrapper">
-              <img src="https://placehold.co/600x700/c9a98a/fff8f0?text=Mind+Illustration"
-                alt="Ilustração de uma mente sendo libertada" class="exp-img" width="600" height="700" loading="lazy" />
-              <!-- Badge flutuante sobre a imagem -->
-              <div class="exp-badge">
-                <i class="bi bi-award-fill" aria-hidden="true"></i>
-                <span>Profissionais licenciados</span>
-              </div>
+              <img src="https://placehold.co/600x700/c9a98a/fff8f0?text=Mind+Illustration" alt="Ilustração de uma mente sendo libertada" class="exp-img" width="600" height="700" loading="lazy" />
             </div>
           </div>
 
-          <!-- Conteúdo textual -->
-          <div class="col-12 col-lg-7 exp-content-col">
-            <div class="exp-content">
 
-              <!-- Título principal da seção -->
+          <div class="col-12 col-lg-7 exp-content-col">
+            <div class="exp-content" id="servicos">
+
+
               <h2 class="section-title" id="exp-title">
                 Uma visão ampla<br />
                 <em>da sua saúde mental.</em>
               </h2>
 
-              <!-- Intro paragraph -->
               <p class="section-intro">
                 Contamos com os melhores psicólogos ao seu lado para solucionar
                 problemas e criar um caminho seguro rumo à saúde mental.
@@ -233,7 +188,6 @@
                   <div class="row justify-content-center">
                     <div class="col-12">
 
-                      <!-- Carrossel Owl Carousel -->
                       <div class="owl-carousel servicos-carousel">
 
                         <!-- Item 1 -->
@@ -254,7 +208,6 @@
                           </div>
                         </div>
 
-                        <!-- Item 2 -->
                         <div class="item">
                           <div class="feature-card">
                             <div class="feature-header">
@@ -342,19 +295,12 @@
     </section>
     <!-- /EXPERIENCE -->
 
-
-    <!-- ==========================================
-         SERVICES SECTION
-         UX: cards de serviço escaneáveis;
-         hover revela CTA; grid 1→2→3 colunas.
-    =========================================== -->
     <section class="services-section" id="services" aria-labelledby="srv-title">
       <div class="container">
 
         <div class="section-header text-center">
-          <p class="section-label">O que oferecemos</p>
           <h2 class="section-title" id="srv-title">
-            Serviços feitos<br /><em>para você</em>
+            Atendimento feito<br /><em>para você</em>
           </h2>
         </div>
 
@@ -391,14 +337,7 @@
 
       </div>
     </section>
-    <!-- /SERVICES -->
 
-
-    <!-- ==========================================
-         TESTIMONIAL SECTION
-         UX: prova social humanizada — citação
-         com foto e nome gera credibilidade.
-    =========================================== -->
     <section class="testimonial-section" aria-labelledby="test-title">
       <div class="container">
 
@@ -472,14 +411,7 @@
         </div>
       </div>
     </section>
-    <!-- /TESTIMONIAL -->
 
-
-    <!-- ==========================================
-         CTA BANNER – Conversão final
-         UX: seção de urgência suave; fundo escuro
-         cria contraste e delimita a "zona de decisão".
-    =========================================== -->
     <section class="cta-banner" id="signup" aria-labelledby="cta-title">
       <div class="container">
         <div class="cta-inner">
@@ -501,27 +433,21 @@
 
   </main>
 
-
-  <!-- =============================================
-       FOOTER
-       UX: links organizados em colunas; marca
-       reforçada; copyright; links de acessibilidade.
-  ============================================== -->
-  <footer class="site-footer" aria-label="Rodapé">
+  <footer class="site-footer" aria-label="Rodapé" id="site-footer">
     <div class="container">
       <div class="footer-grid">
 
         <!-- Coluna: marca + tagline -->
         <div class="footer-brand-col">
           <a href="#" class="footer-brand" aria-label="BT Psycho – início">
-            <span>BT</span><span class="footer-accent">PSYCHO</span>
+            <span>Dr.</span><span class="footer-accent">Ciro Rios</span>
           </a>
           <p class="footer-tagline">
-            Psicologia associada, em qualquer lugar e a qualquer momento.
+            Reencontre sua essência e conquiste sua autonomia emocional
           </p>
           <div class="footer-social" aria-label="Redes sociais">
-            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
-            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="https://www.instagram.com/ciroriospsi/" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="Telefone"><i class="bi bi-telephone-plus"></i></a>
             <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
           </div>
         </div>
@@ -531,40 +457,25 @@
           <p class="footer-col-title">Navegação</p>
           <ul role="list">
             <li><a href="#hero">Home</a></li>
-            <li><a href="#experience">Experiência</a></li>
+            <li><a href="#atuacao">Especialidades e Atuação</a></li>
             <li><a href="#services">Serviços</a></li>
-            <li><a href="#psychologists">Psicólogos</a></li>
-            <li><a href="#about">Sobre nós</a></li>
-          </ul>
-        </nav>
-
-        <!-- Coluna: suporte -->
-        <nav class="footer-nav-col" aria-label="Links do rodapé – Suporte">
-          <p class="footer-col-title">Suporte</p>
-          <ul role="list">
-            <li><a href="#">FAQ</a></li>
-            <li><a href="#">Política de privacidade</a></li>
-            <li><a href="#">Termos de uso</a></li>
-            <li><a href="#">Contato</a></li>
+            <li><a href="#about">Sobre</a></li>
           </ul>
         </nav>
 
         <!-- Coluna: contato -->
-        <div class="footer-contact-col">
+        <div class="footer-contact-col" id="footer-contact-col">
           <p class="footer-col-title">Contato</p>
           <address>
             <p><i class="bi bi-envelope" aria-hidden="true"></i> contato@btpsycho.com</p>
-            <p><i class="bi bi-telephone" aria-hidden="true"></i> (71) 3000-0000</p>
+            <p><i class="bi bi-telephone" aria-hidden="true"></i> +55 (75) 9855-9418</p>
             <p><i class="bi bi-clock" aria-hidden="true"></i> Seg–Sex, 08h–20h</p>
           </address>
         </div>
 
       </div>
 
-      <!-- Rodapé inferior -->
-      <div class="footer-bottom">
-        <p>&copy; 2024 BT PSYCHO. Todos os direitos reservados.</p>
-        <p>Desenvolvido com <i class="bi bi-heart-fill" aria-hidden="true"></i> para a saúde mental.</p>
+        <p>RiosTech <i class="bi bi-heart-fill" aria-hidden="true"></i> para a saúde mental.</p>
       </div>
 
     </div>

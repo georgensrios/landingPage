@@ -1,19 +1,6 @@
-/* ==============================================
-   main.js – Comportamentos UX/UI
-   1. Navbar: adiciona classe "scrolled" ao rolar
-   2. IntersectionObserver: revela elementos ao scroll
-   3. Smooth scroll para âncoras internas
-   4. Destaca o link ativo da navbar ao rolar
-   5. Owl Carousel: inicialização do carrossel
- ============================================== */
-
 (function () {
   'use strict';
 
-  /* ------------------------------------------
-     1. NAVBAR – classe "scrolled" ao rolar
-        Adiciona sombra e solidifica o fundo
-  ------------------------------------------ */
   const navbar = document.getElementById('navbar');
 
   function handleNavbarScroll() {
@@ -27,13 +14,6 @@
   window.addEventListener('scroll', handleNavbarScroll, { passive: true });
   handleNavbarScroll(); // Executa na carga (caso já esteja rolado)
 
-
-  /* ------------------------------------------
-     2. REVEAL – anima elementos ao entrar na
-        viewport via IntersectionObserver
-        Adicione class="reveal" (+ reveal-delay-N)
-        aos elementos que deseja animar.
-  ------------------------------------------ */
   const revealEls = document.querySelectorAll('.reveal');
 
   if (revealEls.length > 0) {
@@ -53,11 +33,6 @@
     revealEls.forEach((el) => revealObserver.observe(el));
   }
 
-
-  /* ------------------------------------------
-     3. SMOOTH SCROLL – âncoras internas
-        Fecha o menu mobile ao clicar num link
-  ------------------------------------------ */
   document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
     anchor.addEventListener('click', function (e) {
       const target = document.querySelector(this.getAttribute('href'));
@@ -80,11 +55,6 @@
     });
   });
 
-
-  /* ------------------------------------------
-     4. ACTIVE NAV LINK – destaca o link ativo
-        conforme a seção visível na viewport
-  ------------------------------------------ */
   const sections   = document.querySelectorAll('section[id]');
   const navLinks   = document.querySelectorAll('.navbar-btpsycho .nav-link');
   const navHeight  = navbar ? navbar.offsetHeight : 0;
@@ -113,10 +83,6 @@
   setActiveLink();
 
 
-  /* ------------------------------------------
-     5. OWL CAROUSEL – inicialização do
-        carrossel de serviços
-  ------------------------------------------ */
   $(document).ready(function(){
     $('.servicos-carousel').owlCarousel({
       loop: true,
