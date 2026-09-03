@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dr. Ciro Rios | Psicólogo Clínico</title>
+  
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+  <!-- Google Fonts: Inter -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Estilos Customizados -->
+  <link href="style.css" rel="stylesheet">
+</head>
+<body class="bg-primary-custom text-main-custom">
+
+  <!-- ================= HEADER / NAVBAR ================= -->
+  <nav class="navbar navbar-expand-lg sticky-top py-3" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand fw-bold navbar-brand-title" href="#">
+        Dr. Ciro Rios <span class="navbar-brand-subtitle">| Psicólogo</span>
+      </a>
+      
+      <button class="navbar-toggler shadow-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav gap-3 align-items-center">
+          <li class="nav-item"><a class="nav-link fw-medium text-muted-custom" href="#especialidades">Especialidades</a></li>
+          <li class="nav-item"><a class="nav-link fw-medium text-muted-custom" href="#sobre">Sobre Mim</a></li>
+          <li class="nav-item"><a class="nav-link fw-medium text-muted-custom" href="#faq">Dúvidas</a></li>
+          <li class="nav-item d-none d-lg-block ms-3">
+            <a href="#agendamento" class="btn btn-outline-custom fw-semibold px-4">Contato</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ================= HERO SECTION ================= -->
+  <section class="hero-section py-5 d-flex align-items-center">
+    <div class="container hero-content">
+      <div class="row align-items-center flex-column-reverse flex-lg-row">
+        
+        <div class="col-lg-6 pe-lg-5 mt-5 mt-lg-0 text-center text-lg-start">
+          <span class="text-uppercase fw-bold mb-3 d-inline-block hero-pre-title">
+            Atendimento Psicológico
+          </span>
+          <h1 class="display-4 fw-bold mb-4 hero-title">
+            Um espaço seguro para ressignificar sua jornada emocional.
+          </h1>
+          <p class="lead mb-5 text-muted-custom">
+            Encontre clareza, equilíbrio e suporte especializado com o Dr. Ciro Rios. Acompanhamento focado no seu bem-estar, com opções de sessões online ou presenciais.
+          </p>
+          <div class="d-flex flex-column flex-sm-row justify-content-center justify-content-lg-start gap-3">
+            <a href="#agendamento" class="btn btn-cta btn-lg px-5 py-3 shadow-sm">
+              Agendar Minha Primeira Sessão
+            </a>
+          </div>
+          <div class="mt-4">
+            <small class="text-muted-custom fw-medium hero-trust-text">
+              <i class="bi bi-shield-check me-1 fs-6 text-success"></i> CRP XX/XXXXX — Atendimento sigiloso pautado na ética.
+            </small>
+          </div>
+        </div>
+
+        <div class="col-lg-6 text-center">
+          <div class="position-relative d-inline-block">
+            <div class="hero-img-bg"></div>
+            <img src="./arquivos/DrCiroRios.jpg" alt="Consultório" class="img-fluid img-rounded hero-img">
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ESPECIALIDADES ================= -->
+  <section id="especialidades" class="py-5 bg-secondary-custom">
+    <div class="container py-5">
+      <div class="text-center mb-5 mx-auto section-header">
+        <span class="text-uppercase fw-bold mb-2 d-inline-block section-pre-title">Abordagens</span>
+        <h2 class="fw-bold mb-3 text-main-custom">Como posso ajudar você</h2>
+        <p class="text-muted-custom">Acompanhamento especializado para diferentes momentos da vida.</p>
+      </div>
+      
+      <div class="row g-4 mt-2">
+        <!-- Card 1 -->
+        <div class="col-md-4">
+          <div class="card h-100 p-4 specialty-card border-0">
+            <div class="specialty-icon-wrapper">
+              <i class="bi bi-cloud-haze fs-3"></i>
+            </div>
+            <h3 class="h5 fw-bold mb-3 text-brand-primary">Ansiedade e Estresse</h3>
+            <p class="card-text mb-0 text-muted-custom card-desc">Ferramentas práticas para gerenciar crises, entender gatilhos e retomar o controle da sua rotina diária.</p>
+          </div>
+        </div>
+        <!-- Card 2 -->
+        <div class="col-md-4">
+          <div class="card h-100 p-4 specialty-card border-0">
+            <div class="specialty-icon-wrapper">
+              <i class="bi bi-heart-pulse fs-3"></i>
+            </div>
+            <h3 class="h5 fw-bold mb-3 text-brand-primary">Depressão</h3>
+            <p class="card-text mb-0 text-muted-custom card-desc">Um espaço de acolhimento sem julgamentos para tratar a apatia e resgatar o sentido e a vitalidade.</p>
+          </div>
+        </div>
+        <!-- Card 3 -->
+        <div class="col-md-4">
+          <div class="card h-100 p-4 specialty-card border-0">
+            <div class="specialty-icon-wrapper">
+              <i class="bi bi-person-lines-fill fs-3"></i>
+            </div>
+            <h3 class="h5 fw-bold mb-3 text-brand-primary">Relacionamentos</h3>
+            <p class="card-text mb-0 text-muted-custom card-desc">Desenvolvimento de comunicação assertiva e limites saudáveis nas esferas amorosa, familiar e profissional.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SOBRE MIM ================= -->
+  <section id="sobre" class="py-5 bg-primary-custom">
+    <div class="container py-5">
+      <div class="row align-items-center">
+        <div class="col-lg-5 mb-5 mb-lg-0 text-center position-relative">
+          <div class="about-img-bg"></div>
+          <img src="./arquivos/DrCiroRios.jpg" alt="Dr. Ciro Rios no consultório" class="img-fluid img-rounded position-relative z-1">
+        </div>
+        <div class="col-lg-6 offset-lg-1">
+          <span class="text-uppercase fw-bold mb-2 d-block section-pre-title">Conheça seu Psicólogo</span>
+          <h2 class="fw-bold mb-4 text-main-custom">Muito prazer, sou Ciro Rios.</h2>
+          <p class="text-muted-custom">Com foco em promover saúde mental de forma ética e acolhedora, minha missão é auxiliar você a desenvolver autonomia emocional. Acredito que a terapia é um trabalho colaborativo, onde você é o especialista da própria vida e eu forneço as ferramentas técnicas para a travessia.</p>
+          
+          <div class="d-flex flex-column gap-3 mt-4">
+            <div class="d-flex align-items-center">
+              <div class="bg-light rounded-circle p-2 me-3 text-primary"><i class="bi bi-check2-circle fs-5"></i></div>
+              <span class="fw-medium text-dark">Abordagem Baseada em Evidências</span>
+            </div>
+            <div class="d-flex align-items-center">
+              <div class="bg-light rounded-circle p-2 me-3 text-primary"><i class="bi bi-laptop fs-5"></i></div>
+              <span class="fw-medium text-dark">Atendimento Online para todo o Brasil</span>
+            </div>
+            <div class="d-flex align-items-center">
+              <div class="bg-light rounded-circle p-2 me-3 text-primary"><i class="bi bi-geo-alt fs-5"></i></div>
+              <span class="fw-medium text-dark">Consultório Presencial Acolhedor</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FAQ ================= -->
+  <section id="faq" class="py-5 bg-secondary-custom">
+    <div class="container py-5">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold text-main-custom">Dúvidas Frequentes</h2>
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="accordion" id="accordionFaq">
+            
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true">
+                  Como funciona a primeira sessão?
+                </button>
+              </h2>
+              <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#accordionFaq">
+                <div class="accordion-body bg-white text-muted-custom">
+                  A primeira consulta é um momento de acolhimento e escuta. Vamos entender seus motivos para buscar a terapia, alinhar expectativas e explicar como será o nosso plano de trabalho em conjunto.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                  Você atende por planos de saúde?
+                </button>
+              </h2>
+              <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#accordionFaq">
+                <div class="accordion-body bg-white text-muted-custom">
+                  Os atendimentos são estritamente particulares, garantindo foco total no paciente. No entanto, emito recibos e notas fiscais para que você possa solicitar o reembolso junto ao seu convênio médico, de acordo com a sua apólice.
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="py-4 text-center footer-custom">
+    <div class="container">
+      <p class="mb-1 fw-semibold">Dr. Ciro Rios — Psicólogo Clínico</p>
+      <p class="small mb-0 footer-text-muted">CRP XX/XXXXX | © 2026. Feito com cuidado e dedicação.</p>
+    </div>
+  </footer>
+
+  <!-- Botão Flutuante WhatsApp -->
+  <a href="#" class="whatsapp-float" aria-label="Falar no WhatsApp">
+    <i class="bi bi-whatsapp"></i>
+  </a>
+
+  <!-- Bootstrap 5 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Script Customizado -->
+  <script src="script.js"></script>
+</body>
+</html>
